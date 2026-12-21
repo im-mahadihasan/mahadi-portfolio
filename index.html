@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mahadi Hasan — Web Developer, Python Programmer & AI Automation Builder crafting fast, responsive websites and intelligent digital workflows.">
+  <meta name="author" content="Mahadi Hasan">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:title" content="Mahadi Hasan | Web Developer & AI Automation Builder">
+  <meta property="og:description" content="Portfolio showcasing modern web development (HTML, CSS, JS), Python, AI automation projects, goals, and ways to connect.">
+  <meta property="og:type" content="website">
+  <title>Mahadi Hasan — Web Developer &amp; AI Automation</title>
+
+  <!-- Lightweight inline SVG favicon (zero extra network request) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d16'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='32' fill='%2314b8a6'%3EM%3C/text%3E%3C/svg%3E">
+
+  <!-- Non-blocking theme initializer to avoid flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('mh-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Preconnect + font-display:swap for crisp, non-blocking typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="logo" href="#home" aria-label="Mahadi Hasan Home">
+        <span class="logo-mark" aria-hidden="true">M</span>
+        <span class="logo-text">mahadi<span>.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#abilities">Ability</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#goal">Goal</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme" title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-sm btn-primary nav-cta" href="#contact">Hire Me</a>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Web &amp; AI Automation Projects
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Mahadi Hasan</span>
+          </h1>
+
+          <p class="hero-role" aria-live="polite">
+            <span class="role-prefix">I’m a</span>
+            <span class="typed-text" id="typedText">Web Developer</span><span class="cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-summary">
+            I design and build <strong>super-fast, responsive websites</strong> and
+            <strong>smart AI-powered workflows</strong> using HTML, CSS, JavaScript, Python,
+            and modern AI automation tools — turning real-world ideas into clean digital solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span>View Completed Work</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-outline" href="">
+           
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Stay Touch</span>
+            </a>
+          </div>
+
+          <ul class="hero-metrics" aria-label="Quick highlights">
+            <li>
+              <strong>3+ Yrs</strong>
+              <span>Building on the Web</span>
+            </li>
+            <li>
+              <strong>5+</strong>
+              <span>Completed Projects</span>
+            </li>
+            <li>
+              <strong>AI-Era</strong>
+              <span>Python &amp; Automation</span>
+            </li>
+            <li>
+              <strong>Fast</strong>
+              <span>Mobile-First Code</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img
+              src="assets/images/Myself.jpeg"
+              alt="Portrait of Mahadi Hasan"
+              width="413"
+              height="531"
+              fetchpriority="high"
+              decoding="async"
+            >
+            <div class="floating-badge badge-top">
+              <span class="badge-dot teal" aria-hidden="true"></span>
+              <code>HTML · CSS · JS</code>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-dot cyan" aria-hidden="true"></span>
+              <code>Python &amp; AI Agents</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About Me</span>
+          <h2>From foundational web design to the AI era</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p class="lead">
+              Three years ago, I started my journey creating clean graphics and responsive web pages.
+              Today, I combine strong <strong>frontend fundamentals</strong> with
+              <strong>Python and AI automation</strong> to build faster, smarter digital experiences.
+            </p>
+            <p>
+              I have hands-on experience delivering responsive websites, Firebase-powered student
+              result management apps, dynamic WordPress sites for educational institutions, and
+              automated workflows using tools like <strong>n8n</strong>, <strong>ChatGPT</strong>,
+              and modern AI APIs.
+            </p>
+            <p>
+              My approach is simple: keep the code clean, keep the interface intuitive, make every
+              page load fast on any screen, and automate repetitive tasks so people can focus on
+              what matters most.
+            </p>
+
+            <div class="about-cta">
+              <a class="btn btn-primary" href="#contact">Let’s Work Together</a>
+              <a class="btn btn-ghost" href="#goal">Read My Goal →</a>
+            </div>
+          </div>
+
+          <aside class="profile-card reveal" aria-label="Quick profile details">
+            <div class="profile-card-head">
+              <span class="mono-label">// developer.profile</span>
+            </div>
+            <dl class="profile-list">
+              <div>
+                <dt>Name</dt>
+                <dd>Mahadi Hasan</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Feni, Bangladesh</dd>
+              </div>
+              <div>
+                <dt>Core Stack</dt>
+                <dd>HTML, CSS, JS, Python</dd>
+              </div>
+              <div>
+                <dt>AI Focus</dt>
+                <dd>AI Agents, n8n, LLM Tools</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:personalinfo.mahdihasan@gmail.com">personalinfo.mahdihasan@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd><span class="inline-status">Open to collaborations</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Ability / What I Do -->
+    <section class="section section-alt" id="abilities">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Working Ability</span>
+          <h2>What I can build and deliver for you</h2>
+          <p class="section-sub">Practical skills shaped by real projects — built for speed, clarity, and modern AI-era productivity.</p>
+        </div>
+
+        <div class="abilities-grid">
+          <article class="ability-card reveal">
+            <div class="ability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Modern Web Development</h3>
+            <p>Responsive, lightweight, accessible websites built with semantic HTML5, modern CSS (Grid/Flexbox), and vanilla JavaScript engineered for fast load times.</p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive UI</li>
+            </ul>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                <circle cx="12" cy="5" r="2"></circle>
+                <path d="M12 7v4"></path>
+                <line x1="8" y1="16" x2="8" y2="16"></line>
+                <line x1="16" y1="16" x2="16" y2="16"></line>
+              </svg>
+            </div>
+            <h3>Python &amp; AI Automation</h3>
+            <p>Automating repetitive tasks, connecting APIs, and building intelligent AI agents using Python, n8n, ChatGPT, and modern LLM-powered workflows.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>n8n</li>
+              <li>AI Agents</li>
+              <li>APIs</li>
+            </ul>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>Web Apps &amp; Institute Portals</h3>
+            <p>Data-driven solutions like Firebase student result management systems and dynamic WordPress sites with teacher logins and instant search.</p>
+            <ul class="tag-list">
+              <li>Firebase</li>
+              <li>WordPress</li>
+              <li>Dashboards</li>
+            </ul>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </div>
+            <h3>AI Media &amp; Visual Design</h3>
+            <p>Clean branding, social visuals, and AI-assisted short-form video creation using Canva, Photoshop, and generative AI platforms paired with SEO basics.</p>
+            <ul class="tag-list">
+              <li>AI Video</li>
+              <li>Canva</li>
+              <li>Photoshop</li>
+              <li>SEO Basics</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- How I Work Strip -->
+        <div class="process-strip reveal" aria-label="My workflow">
+          <div class="process-step">
+            <span class="step-num">01</span>
+            <div>
+              <strong>Understand &amp; Plan</strong>
+              <p>Clarify the real problem, audience, and simplest technical path.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-num">02</span>
+            <div>
+              <strong>Build &amp; Automate</strong>
+              <p>Write clean code, craft responsive UI, and connect smart AI workflows.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-num">03</span>
+            <div>
+              <strong>Optimize &amp; Deliver</strong>
+              <p>Test speed across devices, refine details, and hand over cleanly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Updated Skills</span>
+          <h2>Technologies I use in the AI era</h2>
+          <p class="section-sub">Filter by category to explore my web development, Python, AI automation, and creative stack.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-skill-filter="all">All Skills</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="web">Web Development</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="ai">Python &amp; AI</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="creative">Design &amp; Growth</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <div>
+                <h3>HTML5 &amp; Semantic Web</h3>
+                <span class="skill-cat">Web Development</span>
+              </div>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar" aria-label="HTML5 proficiency 95%">
+              <span style="--level: 95%;"></span>
+            </div>
+            <p>Clean, accessible, SEO-friendly markup for modern websites and web apps.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <div>
+                <h3>CSS3 &amp; Responsive Design</h3>
+                <span class="skill-cat">Web Development</span>
+              </div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar" aria-label="CSS3 proficiency 92%">
+              <span style="--level: 92%;"></span>
+            </div>
+            <p>Flexbox, Grid, custom properties, fluid layouts, dark/light themes, and animations.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <div>
+                <h3>JavaScript (ES6+)</h3>
+                <span class="skill-cat">Web Development</span>
+              </div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar" aria-label="JavaScript proficiency 85%">
+              <span style="--level: 85%;"></span>
+            </div>
+            <p>Interactive DOM logic, async API calls, client-side validation, and fast vanilla apps.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="ai">
+            <div class="skill-top">
+              <div>
+                <h3>Python Programming</h3>
+                <span class="skill-cat">Python &amp; AI</span>
+              </div>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar" aria-label="Python proficiency 80%">
+              <span style="--level: 80%;"></span>
+            </div>
+            <p>Automation scripts, data handling, backend logic, and integrating AI services.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="ai">
+            <div class="skill-top">
+              <div>
+                <h3>AI Automation &amp; Workflows</h3>
+                <span class="skill-cat">Python &amp; AI</span>
+              </div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar" aria-label="AI Automation proficiency 92%">
+              <span style="--level: 92%;"></span>
+            </div>
+            <p>End-to-end automated workflows with n8n, webhooks, AI agents, and task triggers.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="ai">
+            <div class="skill-top">
+              <div>
+                <h3>Prompt Engineering &amp; LLMs</h3>
+                <span class="skill-cat">Python &amp; AI</span>
+              </div>
+              <span class="skill-pct">94%</span>
+            </div>
+            <div class="skill-bar" aria-label="Prompt Engineering proficiency 94%">
+              <span style="--level: 94%;"></span>
+            </div>
+            <p>Leveraging ChatGPT, Gemini, and AI coding assistants to ship smarter, faster solutions.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <div>
+                <h3>Firebase &amp; WordPress</h3>
+                <span class="skill-cat">Web Development</span>
+              </div>
+              <span class="skill-pct">86%</span>
+            </div>
+            <div class="skill-bar" aria-label="Firebase and WordPress proficiency 86%">
+              <span style="--level: 86%;"></span>
+            </div>
+            <p>Real-time databases, auth-backed web apps, and custom institutional CMS portals.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="creative">
+            <div class="skill-top">
+              <div>
+                <h3>Design, Canva &amp; Photoshop</h3>
+                <span class="skill-cat">Design &amp; Growth</span>
+              </div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar" aria-label="Visual design proficiency 88%">
+              <span style="--level: 88%;"></span>
+            </div>
+            <p>User-focused layouts, crisp graphics, thumbnails, and cohesive brand visuals.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="creative">
+            <div class="skill-top">
+              <div>
+                <h3>Digital Marketing &amp; Problem Solving</h3>
+                <span class="skill-cat">Design &amp; Growth</span>
+              </div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar" aria-label="Digital marketing and problem solving proficiency 85%">
+              <span style="--level: 85%;"></span>
+            </div>
+            <p>Online visibility fundamentals, audience clarity, and structured creative troubleshooting.</p>
+          </article>
+        </div>
+
+        <!-- Additional AI-Era Toolkit -->
+        <div class="toolkit-bar reveal">
+          <span class="mono-label">AI-Era Toolkit:</span>
+          <div class="chip-row">
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">n8n</span>
+            <span class="chip">ChatGPT / OpenAI</span>
+            <span class="chip">Google Gemini</span>
+            <span class="chip">AI Code Assistants</span>
+            <span class="chip">AI Video Generation</span>
+            <span class="chip">Web Performance</span>
+            <span class="chip">Responsive Testing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Completed Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Completed Works</span>
+          <h2>Projects I’ve built &amp; shipped</h2>
+          <p class="section-sub">A selection of web apps, AI automation systems, and digital content projects completed so far.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-project-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-project-filter="web">Web &amp; Apps</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-project-filter="automation">AI Automation</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-project-filter="content">Content &amp; Media</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-category="web" data-project-id="student-result">
+            <div class="project-media">
+              <img src="assets/images/project-student-results.webp" alt="Student Result Management System interface illustration" width="900" height="819" loading="lazy" decoding="async">
+              <span class="project-badge">Web App</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Result Management</h3>
+              <p>A fast web application powered by Firebase to store, manage, search, and generate accurate student results effortlessly.</p>
+              <ul class="tag-list">
+                <li>HTML/CSS/JS</li>
+                <li>Firebase</li>
+                <li>Web App</li>
+              </ul>
+              <button class="project-link" type="button" data-open-modal="student-result">
+                <span>View Details</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="automation" data-project-id="ai-agent">
+            <div class="project-media media-contain media-light">
+              <img src="assets/images/project-ai-agent.webp" alt="AI Agent for Task Automation illustration" width="900" height="900" loading="lazy" decoding="async">
+              <span class="project-badge">AI Automation</span>
+            </div>
+            <div class="project-body">
+              <h3>AI Agent for Task Automation</h3>
+              <p>Designed automated end-to-end workflows combining ChatGPT and n8n to handle routine digital tasks smartly with minimal manual work.</p>
+              <ul class="tag-list">
+                <li>n8n</li>
+                <li>ChatGPT</li>
+                <li>Python / APIs</li>
+              </ul>
+              <button class="project-link" type="button" data-open-modal="ai-agent">
+                <span>View Details</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web" data-project-id="institute-site">
+            <div class="project-media">
+              <img src="assets/images/project-institute.webp" alt="Institute Management Website digital education concept" width="900" height="598" loading="lazy" decoding="async">
+              <span class="project-badge">CMS Portal</span>
+            </div>
+            <div class="project-body">
+              <h3>Institute Management Website</h3>
+              <p>A dynamic WordPress platform built for educational institutions featuring secure teacher login panels and instant student result search.</p>
+              <ul class="tag-list">
+                <li>WordPress</li>
+                <li>Custom CSS</li>
+                <li>Portal UX</li>
+              </ul>
+              <button class="project-link" type="button" data-open-modal="institute-site">
+                <span>View Details</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="automation content" data-project-id="ai-video">
+            <div class="project-media">
+              <img src="assets/images/project-ai-video.webp" alt="AI-based video creation workstation" width="900" height="506" loading="lazy" decoding="async">
+              <span class="project-badge">Generative AI</span>
+            </div>
+            <div class="project-body">
+              <h3>AI-Based Video Creation</h3>
+              <p>A streamlined production workflow generating custom visuals, voiceovers, and engaging short-form videos with modern generative AI tools.</p>
+              <ul class="tag-list">
+                <li>AI Video</li>
+                <li>Prompting</li>
+                <li>Editing</li>
+              </ul>
+              <button class="project-link" type="button" data-open-modal="ai-video">
+                <span>View Details</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="content" data-project-id="wiseverse">
+            <div class="project-media media-contain media-wiseverse">
+              <img src="assets/images/project-wiseverse.webp" alt="Wiseverse holistic health and wellness logo" width="900" height="600" loading="lazy" decoding="async">
+              <span class="project-badge">Brand &amp; Channel</span>
+            </div>
+            <div class="project-body">
+              <h3>Wiseverse YouTube Channel</h3>
+              <p>Holistic health and wellness content brand featuring clean visual identity, research-backed scripts, and AI-assisted video production.</p>
+              <ul class="tag-list">
+                <li>Branding</li>
+                <li>AI Content</li>
+                <li>YouTube</li>
+              </ul>
+              <button class="project-link" type="button" data-open-modal="wiseverse">
+                <span>View Details</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- GitHub Explore Card -->
+          <article class="project-card project-card-cta reveal" data-category="all">
+            <div class="project-cta-inner">
+              <div class="ability-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+              </div>
+              <h3>More Experiments on GitHub</h3>
+              <p>I’m continuously building new web interfaces, Python scripts, and AI automation prototypes. Check out my repositories to see what’s next.</p>
+              <a class="btn btn-outline" href="https://github.com/im-mahadihasan" target="_blank" rel="noopener noreferrer">
+                <span>Visit GitHub</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Goal & Vision Section -->
+    <section class="section" id="goal">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">My Goal &amp; Vision</span>
+          <h2>Where I’m heading next</h2>
+        </div>
+
+        <div class="goal-hero-card reveal">
+          <span class="mono-label">// mission_statement</span>
+          <blockquote>
+            “My goal is to bridge clean, lightning-fast web development with Python and intelligent AI automation — building reliable digital tools that save time, empower businesses and educators, and create real value in the AI era.”
+          </blockquote>
+        </div>
+
+        <div class="goal-pillars">
+          <article class="pillar-card reveal">
+            <span class="pillar-num">01</span>
+            <h3>Master Full-Stack &amp; Python</h3>
+            <p>Deepening my JavaScript, Python, backend API, and database architecture skills to ship complete, scalable applications from start to finish.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">02</span>
+            <h3>Build Practical AI Systems</h3>
+            <p>Designing smart AI agents and automated workflows that solve everyday problems for students, institutions, creators, and growing businesses.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">03</span>
+            <h3>Grow With Sincerity &amp; Impact</h3>
+            <p>Partnering with clients worldwide on honest, high-quality work while continuously learning new technologies and sharing useful knowledge.</p>
+          </article>
+        </div>
+
+        <div class="timeline reveal" aria-label="Growth journey timeline">
+          <div class="timeline-item">
+            <span class="timeline-year">2023</span>
+            <div class="timeline-content">
+              <h4>The Foundation</h4>
+              <p>Started with HTML, CSS, JavaScript, Canva, Photoshop, WordPress, and launched my first personal portfolio and educational web tools.</p>
+            </div>
+          </div>
+          <div class="timeline-item current">
+            <span class="timeline-year">Today</span>
+            <div class="timeline-content">
+              <h4>Web Dev + AI Era</h4>
+              <p>Expanded into Python programming, n8n workflow automation, AI agents, modern prompt engineering, and performance-first responsive design.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">Next Goal</span>
+            <div class="timeline-content">
+              <h4>Full-Stack AI Builder</h4>
+              <p>Launching impactful web + AI automation products and collaborating on real-world engineering projects globally.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Contact Me</span>
+          <h2>Let’s build something meaningful</h2>
+          <p class="section-sub">Have a project idea, question, or just want to say Salaam? I’d love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              I believe in communication built on sincerity, clarity, and mutual respect.
+              Whether you need a fast responsive website, a custom school/institute portal,
+              or an AI-powered automation workflow — I’m just a message away, InshaAllah!
+            </p>
+
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label">Location</span>
+                  <strong>Feni, Bangladesh</strong>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="info-email-row">
+                  <div>
+                    <span class="info-label">Email</span>
+                    <a class="email-link" href="mailto:personalinfo.mahdihasan@gmail.com">personalinfo.mahdihasan@gmail.com</a>
+                  </div>
+                  <button class="copy-btn" id="copyEmailBtn" type="button" aria-label="Copy email address" title="Copy email">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span id="copyEmailLabel">Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label">Availability</span>
+                  <strong>Open for freelance &amp; remote work</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form
+               To receive submissions directly in your inbox on static hosting (GitHub Pages/Netlify),
+               replace action="" with your Formspree or Web3Forms endpoint and remove the mailto fallback logic in script.js. -->
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="Website, Python script, AI automation..." required>
+              <span class="field-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <div class="label-row">
+                <label for="message">Message</label>
+                <span class="char-count" id="charCount">0 / 1000</span>
+              </div>
+              <textarea id="message" name="message" rows="5" maxlength="1000" placeholder="Tell me about your project, goals, or question..." required></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary btn-block" type="submit" id="submitBtn">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Social Media Icons -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="#home" aria-label="Back to top">
+            <span class="logo-mark" aria-hidden="true">M</span>
+            <span class="logo-text">mahadi<span>.</span></span>
+          </a>
+          <p>Web Developer, Python Programmer &amp; AI Automation Builder based in Feni, Bangladesh.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#abilities">Ability</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#goal">Goal</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Social media links">
+          <h3>Connect With Me</h3>
+          <div class="social-icons">
+            <a class="social-link" href="https://facebook.com/im.mahadihasan" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14c-.29-.04-1.3-.14-2.47-.14-2.44 0-4.12 1.49-4.12 4.23v2.37H7.44v3.2h2.76V22h3.3z"/>
+              </svg>
+            </a>
+            <a class="social-link" href="https://instagram.com/im.mahadihasan" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a class="social-link" href="https://github.com/im-mahadihasan" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+            </a>
+            <!-- TODO: Replace with your real LinkedIn URL -->
+            <a class="social-link" href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn (update URL)">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94zM20.44 13.02c0-3.03-1.62-4.44-3.78-4.44-1.74 0-2.52.96-2.96 1.63V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.26-.66.86-1.35 1.87-1.35 1.32 0 1.85 1.01 1.85 2.48v5.9h3.38v-6.48z"/>
+              </svg>
+            </a>
+            <!-- TODO: Replace with your real X / Twitter URL -->
+            <a class="social-link" href="https://x.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X / Twitter (update URL)">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <!-- TODO: Replace with your real YouTube channel URL (e.g., Wiseverse) -->
+            <a class="social-link" href="https://youtube.com/@yourchannel" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube (update URL)">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.24 3.6-6.24 3.6z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear">2026</span> <strong>Mahadi Hasan</strong>. All rights reserved.</p>
+        <p class="footer-note">Built with pure HTML, CSS &amp; JS — zero heavy frameworks.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Project Details Modal -->
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-media" id="modalMedia">
+        <img id="modalImage" src="" alt="" loading="lazy">
+      </div>
+      <div class="modal-body">
+        <span class="project-badge modal-badge" id="modalCategory"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-block">
+          <h4>Key Highlights</h4>
+          <ul id="modalHighlights"></ul>
+        </div>
+        <div class="modal-block">
+          <h4>Technologies Used</h4>
+          <ul class="tag-list" id="modalTech"></ul>
+        </div>
+        <div class="modal-actions">
+          <a class="btn btn-primary btn-sm" href="#contact" id="modalDiscuss">Discuss a Similar Project</a>
+          <button class="btn btn-outline btn-sm" type="button" id="modalDone">Close</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
